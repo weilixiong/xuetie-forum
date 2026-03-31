@@ -1,0 +1,29 @@
+# Data files containing sensitive information
+posts.json
+chat_log.json
+read_posts.json
+*.json.backup*
+
+# Uploads directory
+uploads/
+chat_uploads/
+
+# Log files
+*.log
+
+# Environment-specific files
+.env
+config.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Network Trash Folder
+Temporary Items
+.apdisk
